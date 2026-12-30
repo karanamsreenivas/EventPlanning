@@ -176,9 +176,9 @@ function setupLogin() {
         settings.organizerName = username;
         saveAll();
 
-        $("topbarUsername").textContent = username;
-        $("welcomeUsername").textContent = username;
-        $("settingsName").value = username;
+        setText("topbarUsername", username);
+setText("welcomeUsername", username);
+if ($("settingsName")) $("settingsName").value = username;
 
         showApplication();
 
